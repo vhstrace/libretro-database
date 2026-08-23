@@ -1080,7 +1080,7 @@ cheat269_desc = "Start a new game with every item, upgraded versions"
 cheat269_code = "ZAKZLGAA"
 cheat269_enable = false
 
-cheat270_desc = "Start a new game with dark ring, dark potion, dark candle"
+cheat270_desc = "Start a new game with dark ring, dark potion, dark candle (can't kill Ganon)"
 cheat270_code = "LAKZLGAA"
 cheat270_enable = false
 
