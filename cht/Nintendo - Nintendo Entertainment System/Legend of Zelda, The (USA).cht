@@ -1,4 +1,4 @@
-cheats = 298
+cheats = 299
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1191,3 +1191,7 @@ cheat296_enable = false
 cheat297_desc = "Group-0 monsters drop a heart container first in the kill cycle"
 cheat297_code = "ZPKLZAZX"
 cheat297_enable = false
+
+cheat298_desc = "Link can walk on water (overworld)"
+cheat298_code = "OPSUAEOE"
+cheat298_enable = false
