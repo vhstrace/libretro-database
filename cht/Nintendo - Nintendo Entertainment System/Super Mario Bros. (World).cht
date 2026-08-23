@@ -1,4 +1,4 @@
-cheats = 712
+cheats = 713
 
 cheat0_desc = "Always Big"
 cheat0_code = "0754:00+0756:01"
@@ -2847,3 +2847,7 @@ cheat710_enable = false
 cheat711_desc = "Spiny Egg hatches into RedKoopa"
 cheat711_code = "TOUTZATG+LEUTAAPA"
 cheat711_enable = false
+
+cheat712_desc = "Spiny Egg hatches into RedParatroopa"
+cheat712_code = "TOUTZATG+YEUTAAPE"
+cheat712_enable = false
