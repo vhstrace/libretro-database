@@ -1,4 +1,4 @@
-cheats = 286
+cheats = 287
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1143,3 +1143,7 @@ cheat284_enable = false
 cheat285_desc = "Disable music"
 cheat285_code = "XTKPUAAX+XTKPKELV+XTKPSEKO"
 cheat285_enable = false
+
+cheat286_desc = "Don't lose a Rupee when firing an arrow"
+cheat286_code = "XVEEXVVV+XVEEUVTN+XVEEKTTE"
+cheat286_enable = false
