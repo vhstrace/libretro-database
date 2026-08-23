@@ -1,4 +1,4 @@
-cheats = 272
+cheats = 273
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1087,3 +1087,7 @@ cheat270_enable = false
 cheat271_desc = "Basic items (coins, hearts) get the same hold-up fanfare as major items"
 cheat271_code = "AENZUUIA"
 cheat271_enable = false
+
+cheat272_desc = "Bombed rock walls reveal stairs instead of a cave mouth"
+cheat272_code = "AYEEOYGZ"
+cheat272_enable = false
