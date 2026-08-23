@@ -1,4 +1,4 @@
-cheats = 692
+cheats = 693
 
 cheat0_desc = "Always Big"
 cheat0_code = "0754:00+0756:01"
@@ -2767,3 +2767,7 @@ cheat690_enable = false
 cheat691_desc = "Kicked shells move really slowly"
 cheat691_code = "PSVIOEYG"
 cheat691_enable = false
+
+cheat692_desc = "Lakitu throws Hammer Bros"
+cheat692_code = "TPKKIKTP"
+cheat692_enable = false
