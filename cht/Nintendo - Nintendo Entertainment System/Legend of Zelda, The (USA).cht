@@ -1,4 +1,4 @@
-cheats = 293
+cheats = 294
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1171,3 +1171,7 @@ cheat291_enable = false
 cheat292_desc = "Every overworld screen has a boomerang waiting outside"
 cheat292_code = "ESOUUAEY+IOEUXEZO"
 cheat292_enable = false
+
+cheat293_desc = "Every overworld screen has a heart container waiting outside"
+cheat293_code = "ESOUUAEY"
+cheat293_enable = false
