@@ -1,4 +1,4 @@
-cheats = 268
+cheats = 269
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1071,3 +1071,7 @@ cheat266_enable = false
 cheat267_desc = "Bomb and Candle secret entrances always revealed"
 cheat267_code = "AENAVTLP+AAEANYIA+AAOEOYZZ+AAUAONGA"
 cheat267_enable = false
+
+cheat268_desc = "Start a new game with every item"
+cheat268_code = "PAKZLGAA"
+cheat268_enable = false
