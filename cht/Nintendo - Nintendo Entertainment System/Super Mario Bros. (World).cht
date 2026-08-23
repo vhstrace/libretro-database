@@ -1,4 +1,4 @@
-cheats = 700
+cheats = 701
 
 cheat0_desc = "Always Big"
 cheat0_code = "0754:00+0756:01"
@@ -2799,3 +2799,7 @@ cheat698_enable = false
 cheat699_desc = "Lakitu throws Lakitu"
 cheat699_code = "TPKKIKTP+PPKKLGIA"
 cheat699_enable = false
+
+cheat700_desc = "Spiny Egg hatches into BulletBill_FrenzyVar"
+cheat700_code = "TOUTZATG+AEUTAAPE"
+cheat700_enable = false
