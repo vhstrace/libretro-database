@@ -1,4 +1,4 @@
-cheats = 266
+cheats = 267
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1063,3 +1063,7 @@ cheat264_enable = false
 cheat265_desc = "Walk Through Walls On Overworld And Dungeons (ALT) [READ NOTE]"
 cheat265_code = "XTONLPLE"
 cheat265_enable = false
+
+cheat266_desc = "All enemies on a screen always spawn even if you've defeated some before"
+cheat266_code = "AVXOTAEZ+AVOPLZEZ"
+cheat266_enable = false
