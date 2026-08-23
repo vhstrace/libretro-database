@@ -1,4 +1,4 @@
-cheats = 289
+cheats = 290
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1155,3 +1155,7 @@ cheat287_enable = false
 cheat288_desc = "Dungeon ambient sound plays where it normally doesn't"
 cheat288_code = "APXPGLAA"
 cheat288_enable = false
+
+cheat289_desc = "Enemies always frozen as if you picked up a Clock"
+cheat289_code = "OZSTUZSE"
+cheat289_enable = false
