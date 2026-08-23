@@ -1,4 +1,4 @@
-cheats = 722
+cheats = 723
 
 cheat0_desc = "Always Big"
 cheat0_code = "0754:00+0756:01"
@@ -2887,3 +2887,7 @@ cheat720_enable = false
 cheat721_desc = "Hammer Bros summon Bowser's fire breath"
 cheat721_code = "AKNKSPKP+NKNKVOXU+IPKGOYZP"
 cheat721_enable = false
+
+cheat722_desc = "Hammer Bros summon leaping cheep-cheeps"
+cheat722_code = "AKNKSPKP+NKNKVOXU+GPKGOYZP"
+cheat722_enable = false
