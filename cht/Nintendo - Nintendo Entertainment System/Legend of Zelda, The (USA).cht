@@ -1,4 +1,4 @@
-cheats = 304
+cheats = 305
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1215,3 +1215,7 @@ cheat302_enable = false
 cheat303_desc = "Octoroks (Red + Blue, all variants) move much faster"
 cheat303_code = "ATOAOGAZ"
 cheat303_enable = false
+
+cheat304_desc = "Overworld cave people are shuffled to the next cave kind"
+cheat304_code = "PVNETSZV"
+cheat304_enable = false
