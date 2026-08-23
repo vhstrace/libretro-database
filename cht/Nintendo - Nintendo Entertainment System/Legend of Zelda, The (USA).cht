@@ -1,4 +1,4 @@
-cheats = 276
+cheats = 277
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1103,3 +1103,7 @@ cheat274_enable = false
 cheat275_desc = "Boulders come down almost continuously"
 cheat275_code = "LEUEVEYP"
 cheat275_enable = false
+
+cheat276_desc = "Burn and bomb secrets open from four times further away"
+cheat276_code = "AGSAUYAP"
+cheat276_enable = false
