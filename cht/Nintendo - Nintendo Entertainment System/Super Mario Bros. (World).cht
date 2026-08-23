@@ -1,4 +1,4 @@
-cheats = 719
+cheats = 720
 
 cheat0_desc = "Always Big"
 cheat0_code = "0754:00+0756:01"
@@ -2875,3 +2875,7 @@ cheat717_enable = false
 cheat718_desc = "Pressing Up makes Mario hide in the background"
 cheat718_code = "AEVSUTGE+AENIUTTI+AENSOTAI+YAEIEYLA"
 cheat718_enable = false
+
+cheat719_desc = "Hammer Bros throw spiny eggs"
+cheat719_code = "AKNKSPKP+NKNKVOXU+IEUKALPP+AENGALKY"
+cheat719_enable = false
