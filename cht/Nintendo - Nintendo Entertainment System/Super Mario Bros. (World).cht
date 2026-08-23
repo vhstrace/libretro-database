@@ -1,4 +1,4 @@
-cheats = 715
+cheats = 716
 
 cheat0_desc = "Always Big"
 cheat0_code = "0754:00+0756:01"
@@ -2859,3 +2859,7 @@ cheat713_enable = false
 cheat714_desc = "Up while standing makes Mario enter a secret pipe"
 cheat714_code = "AEVSUTGE+AENIUTTI+AENSOTAI"
 cheat714_enable = false
+
+cheat715_desc = "Up fires the fireworks blast sound"
+cheat715_code = "VYOUAOLE"
+cheat715_enable = false
