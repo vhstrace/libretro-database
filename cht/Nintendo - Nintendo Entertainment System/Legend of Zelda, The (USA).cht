@@ -1,4 +1,4 @@
-cheats = 301
+cheats = 302
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1203,3 +1203,7 @@ cheat299_enable = false
 cheat300_desc = "Map always active for the current dungeon"
 cheat300_code = "AAXLIAKY"
 cheat300_enable = false
+
+cheat301_desc = "Monster arrows move very slowly"
+cheat301_code = "AZKAEAEA"
+cheat301_enable = false
