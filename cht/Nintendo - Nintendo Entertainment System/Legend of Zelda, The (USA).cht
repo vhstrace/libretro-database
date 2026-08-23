@@ -1,4 +1,4 @@
-cheats = 283
+cheats = 284
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1131,3 +1131,7 @@ cheat281_enable = false
 cheat282_desc = "Compass always active for the current dungeon"
 cheat282_code = "AEETTTTG+AAKAYOPA"
 cheat282_enable = false
+
+cheat283_desc = "Descend stairs as rapidly as possible"
+cheat283_code = "AEOASLLA"
+cheat283_enable = false
