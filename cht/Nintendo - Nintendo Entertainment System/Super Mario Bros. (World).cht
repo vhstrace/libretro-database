@@ -1,4 +1,4 @@
-cheats = 690
+cheats = 691
 
 cheat0_desc = "Always Big"
 cheat0_code = "0754:00+0756:01"
@@ -2759,3 +2759,7 @@ cheat688_enable = false
 cheat689_desc = "Fire Flowers also award a 1-up"
 cheat689_code = "ZLUSEAYK"
 cheat689_enable = false
+
+cheat690_desc = "Getting hurt briefly lets you kill on contact"
+cheat690_code = "VOESUENO"
+cheat690_enable = false
