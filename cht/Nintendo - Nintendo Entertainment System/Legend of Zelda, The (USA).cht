@@ -1,4 +1,4 @@
-cheats = 299
+cheats = 300
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1195,3 +1195,7 @@ cheat297_enable = false
 cheat298_desc = "Link can walk on water (overworld)"
 cheat298_code = "OPSUAEOE"
 cheat298_enable = false
+
+cheat299_desc = "Link walks much faster"
+cheat299_code = "EGVLYLAT"
+cheat299_enable = false
