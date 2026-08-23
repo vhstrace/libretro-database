@@ -1,4 +1,4 @@
-cheats = 284
+cheats = 285
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1135,3 +1135,7 @@ cheat282_enable = false
 cheat283_desc = "Descend stairs as rapidly as possible"
 cheat283_code = "AEOASLLA"
 cheat283_enable = false
+
+cheat284_desc = "Disable low-health warning sound"
+cheat284_code = "AAXTUIAG"
+cheat284_enable = false
