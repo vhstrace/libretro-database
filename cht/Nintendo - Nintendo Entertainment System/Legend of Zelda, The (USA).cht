@@ -1,4 +1,4 @@
-cheats = 279
+cheats = 280
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1115,3 +1115,7 @@ cheat277_enable = false
 cheat278_desc = "Can do sword attacks without a sword"
 cheat278_code = "AAEAKVXY"
 cheat278_enable = false
+
+cheat279_desc = "Can't collide with flames from the Candle or Magic Book"
+cheat279_code = "AENYUETA"
+cheat279_enable = false
