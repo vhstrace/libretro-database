@@ -1,4 +1,4 @@
-cheats = 291
+cheats = 292
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1163,3 +1163,7 @@ cheat289_enable = false
 cheat290_desc = "Enemy fireballs freeze in midair"
 cheat290_code = "GKNEGLAX+IENEILPY"
 cheat290_enable = false
+
+cheat291_desc = "Enemy fireballs travelling horizontally fly much faster"
+cheat291_code = "ENEEALAY"
+cheat291_enable = false
