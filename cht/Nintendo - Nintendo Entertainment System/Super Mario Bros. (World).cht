@@ -1,4 +1,4 @@
-cheats = 720
+cheats = 721
 
 cheat0_desc = "Always Big"
 cheat0_code = "0754:00+0756:01"
@@ -2879,3 +2879,7 @@ cheat718_enable = false
 cheat719_desc = "Hammer Bros throw spiny eggs"
 cheat719_code = "AKNKSPKP+NKNKVOXU+IEUKALPP+AENGALKY"
 cheat719_enable = false
+
+cheat720_desc = "Hammer Bros summon a bullet bill barrage"
+cheat720_code = "AKNKSPKP+NKNKVOXU+YPKGOYZP"
+cheat720_enable = false
