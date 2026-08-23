@@ -1,4 +1,4 @@
-cheats = 684
+cheats = 685
 
 cheat0_desc = "Always Big"
 cheat0_code = "0754:00+0756:01"
@@ -2735,3 +2735,7 @@ cheat682_enable = false
 cheat683_desc = "Throwing a fireball slams Mario downward"
 cheat683_code = "NPSLZVNN"
 cheat683_enable = false
+
+cheat684_desc = "Green Koopa Troopas move like Red Paratroopas"
+cheat684_code = "NYEKXPYN"
+cheat684_enable = false
