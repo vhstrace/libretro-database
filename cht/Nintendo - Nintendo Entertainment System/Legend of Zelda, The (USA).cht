@@ -1,4 +1,4 @@
-cheats = 282
+cheats = 283
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1127,3 +1127,7 @@ cheat280_enable = false
 cheat281_desc = "Candle flames travel much further before stopping"
 cheat281_code = "AKXNEAAP"
 cheat281_enable = false
+
+cheat282_desc = "Compass always active for the current dungeon"
+cheat282_code = "AEETTTTG+AAKAYOPA"
+cheat282_enable = false
