@@ -1,4 +1,4 @@
-cheats = 278
+cheats = 279
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1111,3 +1111,7 @@ cheat276_enable = false
 cheat277_desc = "Burnt trees open the instant the flame lands"
 cheat277_code = "AGXEXYZA"
 cheat277_enable = false
+
+cheat278_desc = "Can do sword attacks without a sword"
+cheat278_code = "AAEAKVXY"
+cheat278_enable = false
