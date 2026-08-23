@@ -1,4 +1,4 @@
-cheats = 694
+cheats = 695
 
 cheat0_desc = "Always Big"
 cheat0_code = "0754:00+0756:01"
@@ -2775,3 +2775,7 @@ cheat692_enable = false
 cheat693_desc = "Lakitu throws FlyingCheepCheep"
 cheat693_code = "TPKKIKTP+GPKKLGIA"
 cheat693_enable = false
+
+cheat694_desc = "Lakitu throws GreenParatroopaFly"
+cheat694_code = "TPKKIKTP+APKKLGIA"
+cheat694_enable = false
