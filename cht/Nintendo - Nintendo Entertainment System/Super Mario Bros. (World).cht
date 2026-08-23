@@ -1,4 +1,4 @@
-cheats = 689
+cheats = 690
 
 cheat0_desc = "Always Big"
 cheat0_code = "0754:00+0756:01"
@@ -2755,3 +2755,7 @@ cheat687_enable = false
 cheat688_desc = "Every enemy becomes a Green Koopa when it lands from falling"
 cheat688_code = "TOSVPETP"
 cheat688_enable = false
+
+cheat689_desc = "Fire Flowers also award a 1-up"
+cheat689_code = "ZLUSEAYK"
+cheat689_enable = false
