@@ -1,4 +1,4 @@
-cheats = 721
+cheats = 722
 
 cheat0_desc = "Always Big"
 cheat0_code = "0754:00+0756:01"
@@ -2883,3 +2883,7 @@ cheat719_enable = false
 cheat720_desc = "Hammer Bros summon a bullet bill barrage"
 cheat720_code = "AKNKSPKP+NKNKVOXU+YPKGOYZP"
 cheat720_enable = false
+
+cheat721_desc = "Hammer Bros summon Bowser's fire breath"
+cheat721_code = "AKNKSPKP+NKNKVOXU+IPKGOYZP"
+cheat721_enable = false
