@@ -1,4 +1,4 @@
-cheats = 723
+cheats = 724
 
 cheat0_desc = "Always Big"
 cheat0_code = "0754:00+0756:01"
@@ -2891,3 +2891,7 @@ cheat721_enable = false
 cheat722_desc = "Hammer Bros summon leaping cheep-cheeps"
 cheat722_code = "AKNKSPKP+NKNKVOXU+GPKGOYZP"
 cheat722_enable = false
+
+cheat723_desc = "Every free enemy slot clones the first enemy in the area"
+cheat723_code = "TPUGAOSG+AAUGPPTA"
+cheat723_enable = false
