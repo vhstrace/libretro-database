@@ -1,4 +1,4 @@
-cheats = 686
+cheats = 687
 
 cheat0_desc = "Always Big"
 cheat0_code = "0754:00+0756:01"
@@ -2743,3 +2743,7 @@ cheat684_enable = false
 cheat685_desc = "Piranha Plants bob like Podoboos"
 cheat685_code = "OGXGSPUS"
 cheat685_enable = false
+
+cheat686_desc = "Mushroom and flower blocks grow a vine instead"
+cheat686_code = "NSKLEIXS"
+cheat686_enable = false
