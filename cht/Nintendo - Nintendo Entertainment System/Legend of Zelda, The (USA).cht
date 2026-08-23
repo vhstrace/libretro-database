@@ -1,4 +1,4 @@
-cheats = 290
+cheats = 291
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1159,3 +1159,7 @@ cheat288_enable = false
 cheat289_desc = "Enemies always frozen as if you picked up a Clock"
 cheat289_code = "OZSTUZSE"
 cheat289_enable = false
+
+cheat290_desc = "Enemy fireballs freeze in midair"
+cheat290_code = "GKNEGLAX+IENEILPY"
+cheat290_enable = false
