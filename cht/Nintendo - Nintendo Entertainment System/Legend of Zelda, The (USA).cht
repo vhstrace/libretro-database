@@ -1,4 +1,4 @@
-cheats = 271
+cheats = 272
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1083,3 +1083,7 @@ cheat269_enable = false
 cheat270_desc = "Start a new game with dark ring, dark potion, dark candle"
 cheat270_code = "LAKZLGAA"
 cheat270_enable = false
+
+cheat271_desc = "Basic items (coins, hearts) get the same hold-up fanfare as major items"
+cheat271_code = "AENZUUIA"
+cheat271_enable = false
