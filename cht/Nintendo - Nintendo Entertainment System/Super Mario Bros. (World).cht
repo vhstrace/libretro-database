@@ -1,4 +1,4 @@
-cheats = 685
+cheats = 686
 
 cheat0_desc = "Always Big"
 cheat0_code = "0754:00+0756:01"
@@ -2739,3 +2739,7 @@ cheat683_enable = false
 cheat684_desc = "Green Koopa Troopas move like Red Paratroopas"
 cheat684_code = "NYEKXPYN"
 cheat684_enable = false
+
+cheat685_desc = "Piranha Plants bob like Podoboos"
+cheat685_code = "OGXGSPUS"
+cheat685_enable = false
