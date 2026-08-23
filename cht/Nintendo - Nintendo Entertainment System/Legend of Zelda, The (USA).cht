@@ -1,4 +1,4 @@
-cheats = 277
+cheats = 278
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1107,3 +1107,7 @@ cheat275_enable = false
 cheat276_desc = "Burn and bomb secrets open from four times further away"
 cheat276_code = "AGSAUYAP"
 cheat276_enable = false
+
+cheat277_desc = "Burnt trees open the instant the flame lands"
+cheat277_code = "AGXEXYZA"
+cheat277_enable = false
