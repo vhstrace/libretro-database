@@ -1,4 +1,4 @@
-cheats = 688
+cheats = 689
 
 cheat0_desc = "Always Big"
 cheat0_code = "0754:00+0756:01"
@@ -2751,3 +2751,7 @@ cheat686_enable = false
 cheat687_desc = "Every row of bricks is replaced with a jump spring"
 cheat687_code = "UIVOLVTZ"
 cheat687_enable = false
+
+cheat688_desc = "Every enemy becomes a Green Koopa when it lands from falling"
+cheat688_code = "TOSVPETP"
+cheat688_enable = false
