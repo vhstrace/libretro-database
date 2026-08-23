@@ -1,4 +1,4 @@
-cheats = 314
+cheats = 315
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1255,3 +1255,7 @@ cheat312_enable = false
 cheat313_desc = "Regular Sword does more damage"
 cheat313_code = "EEOLTIAP"
 cheat313_enable = false
+
+cheat314_desc = "Square 0 channel plays garbled notes"
+cheat314_code = "NGEOSKEZ"
+cheat314_enable = false
