@@ -1,4 +1,4 @@
-cheats = 295
+cheats = 296
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1179,3 +1179,7 @@ cheat293_enable = false
 cheat294_desc = "Fast NPC text"
 cheat294_code = "AAOESATA"
 cheat294_enable = false
+
+cheat295_desc = "Goriya boomerangs fly much further before turning back"
+cheat295_code = "EKSETPPI"
+cheat295_enable = false
