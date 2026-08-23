@@ -1,4 +1,4 @@
-cheats = 305
+cheats = 306
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1219,3 +1219,7 @@ cheat303_enable = false
 cheat304_desc = "Overworld cave people are shuffled to the next cave kind"
 cheat304_code = "PVNETSZV"
 cheat304_enable = false
+
+cheat305_desc = "Peahats freeze while flying"
+cheat305_code = "ENEAAYEZ"
+cheat305_enable = false
