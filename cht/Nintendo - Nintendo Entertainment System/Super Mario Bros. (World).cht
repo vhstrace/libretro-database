@@ -1,4 +1,4 @@
-cheats = 678
+cheats = 680
 
 cheat0_desc = "Always Big"
 cheat0_code = "0754:00+0756:01"
@@ -2711,3 +2711,11 @@ cheat676_enable = false
 cheat677_desc = "Don't Get Stuck At The Top Of The Screen"
 cheat677_code = "AAYLYA+AAYOGP"
 cheat677_enable = false
+
+cheat678_desc = "Dying runs the fire-flower routine"
+cheat678_code = "IYVLIEPV"
+cheat678_enable = false
+
+cheat679_desc = "Mushroom and flower blocks give a star instead"
+cheat679_code = "SSKLEIXI"
+cheat679_enable = false
