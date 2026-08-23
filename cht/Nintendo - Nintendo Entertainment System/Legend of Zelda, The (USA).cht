@@ -1,4 +1,4 @@
-cheats = 287
+cheats = 288
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1147,3 +1147,7 @@ cheat285_enable = false
 cheat286_desc = "Don't lose a Rupee when firing an arrow"
 cheat286_code = "XVEEXVVV+XVEEUVTN+XVEEKTTE"
 cheat286_enable = false
+
+cheat287_desc = "Dropped items vanish almost at once"
+cheat287_code = "AXVLIENY"
+cheat287_enable = false
