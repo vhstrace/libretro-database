@@ -1,4 +1,4 @@
-cheats = 303
+cheats = 304
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1211,3 +1211,7 @@ cheat301_enable = false
 cheat302_desc = "Monster shots ricochet three times as long before dying"
 cheat302_code = "ATVEGLAZ"
 cheat302_enable = false
+
+cheat303_desc = "Octoroks (Red + Blue, all variants) move much faster"
+cheat303_code = "ATOAOGAZ"
+cheat303_enable = false
