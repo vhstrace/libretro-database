@@ -1,4 +1,4 @@
-cheats = 306
+cheats = 307
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1223,3 +1223,7 @@ cheat304_enable = false
 cheat305_desc = "Peahats freeze while flying"
 cheat305_code = "ENEAAYEZ"
 cheat305_enable = false
+
+cheat306_desc = "Prevent falling rocks from appearing"
+cheat306_code = "AVEAVASL"
+cheat306_enable = false
