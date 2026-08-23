@@ -1,4 +1,4 @@
-cheats = 311
+cheats = 312
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1243,3 +1243,7 @@ cheat309_enable = false
 cheat310_desc = "Recorder reveals an entrance and makes water walkable on any overworld screen"
 cheat310_code = "AEOTNYPZ+AEXTUYTP"
 cheat310_enable = false
+
+cheat311_desc = "Recorder will take you to dungeons you haven't beaten"
+cheat311_code = "GKUXGESX+ANUXIAPY+NUUXTATA+SZNLANNN+PYNLPNNY+TANLZNNY+PGNLLNNN+EINLINNY+LANLTNNY+GGNLYNNN+GANUANNY+OZNUPNNY+GGNUZNNN+OGNULNNY+EZNUGNNY"
+cheat311_enable = false
