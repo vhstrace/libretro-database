@@ -1,4 +1,4 @@
-cheats = 680
+cheats = 681
 
 cheat0_desc = "Always Big"
 cheat0_code = "0754:00+0756:01"
@@ -2719,3 +2719,7 @@ cheat678_enable = false
 cheat679_desc = "Mushroom and flower blocks give a star instead"
 cheat679_code = "SSKLEIXI"
 cheat679_enable = false
+
+cheat680_desc = "The flagpole skips the time-to-score countdown"
+cheat680_code = "XXVSGZZP"
+cheat680_enable = false
