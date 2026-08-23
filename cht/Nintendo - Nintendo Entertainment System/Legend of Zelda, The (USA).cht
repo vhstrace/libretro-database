@@ -1,4 +1,4 @@
-cheats = 300
+cheats = 301
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1199,3 +1199,7 @@ cheat298_enable = false
 cheat299_desc = "Link walks much faster"
 cheat299_code = "EGVLYLAT"
 cheat299_enable = false
+
+cheat300_desc = "Map always active for the current dungeon"
+cheat300_code = "AAXLIAKY"
+cheat300_enable = false
