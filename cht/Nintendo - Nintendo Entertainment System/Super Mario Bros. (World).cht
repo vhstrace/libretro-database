@@ -1,4 +1,4 @@
-cheats = 724
+cheats = 725
 
 cheat0_desc = "Always Big"
 cheat0_code = "0754:00+0756:01"
@@ -2895,3 +2895,7 @@ cheat722_enable = false
 cheat723_desc = "Every free enemy slot clones the first enemy in the area"
 cheat723_code = "TPUGAOSG+AAUGPPTA"
 cheat723_enable = false
+
+cheat724_desc = "Fireballs stick to Mario then explode (fireball init latch inverted)"
+cheat724_code = "VNUUGTVI"
+cheat724_enable = false
