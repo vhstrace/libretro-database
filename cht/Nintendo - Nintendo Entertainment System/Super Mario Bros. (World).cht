@@ -1,4 +1,4 @@
-cheats = 717
+cheats = 718
 
 cheat0_desc = "Always Big"
 cheat0_code = "0754:00+0756:01"
@@ -2867,3 +2867,7 @@ cheat715_enable = false
 cheat716_desc = "Pressing Up on a secret pipe climbs an invisible vine into the sky"
 cheat716_code = "AEVSUTGE+PAEIEYLA"
 cheat716_enable = false
+
+cheat717_desc = "Pressing Up costs a life"
+cheat717_code = "AEVSUTGE+AENIUTTI+AENSOTAI+TAEIEYLA"
+cheat717_enable = false
