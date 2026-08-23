@@ -1,4 +1,4 @@
-cheats = 699
+cheats = 700
 
 cheat0_desc = "Always Big"
 cheat0_code = "0754:00+0756:01"
@@ -2795,3 +2795,7 @@ cheat697_enable = false
 cheat698_desc = "Lakitu throws RedKoopa"
 cheat698_code = "TPKKIKTP+LAKKLGIA"
 cheat698_enable = false
+
+cheat699_desc = "Lakitu throws Lakitu"
+cheat699_code = "TPKKIKTP+PPKKLGIA"
+cheat699_enable = false
