@@ -1,4 +1,4 @@
-cheats = 292
+cheats = 293
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1167,3 +1167,7 @@ cheat290_enable = false
 cheat291_desc = "Enemy fireballs travelling horizontally fly much faster"
 cheat291_code = "ENEEALAY"
 cheat291_enable = false
+
+cheat292_desc = "Every overworld screen has a boomerang waiting outside"
+cheat292_code = "ESOUUAEY+IOEUXEZO"
+cheat292_enable = false
