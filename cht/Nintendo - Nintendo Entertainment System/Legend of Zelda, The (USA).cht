@@ -1,4 +1,4 @@
-cheats = 309
+cheats = 310
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1235,3 +1235,7 @@ cheat307_enable = false
 cheat308_desc = "Projectiles are blocked with the shield even when striking"
 cheat308_code = "AANULUTZ"
 cheat308_enable = false
+
+cheat309_desc = "Ranged monsters get trigger-happy"
+cheat309_code = "AENAANEN"
+cheat309_enable = false
