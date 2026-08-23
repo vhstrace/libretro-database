@@ -1,4 +1,4 @@
-cheats = 693
+cheats = 694
 
 cheat0_desc = "Always Big"
 cheat0_code = "0754:00+0756:01"
@@ -2771,3 +2771,7 @@ cheat691_enable = false
 cheat692_desc = "Lakitu throws Hammer Bros"
 cheat692_code = "TPKKIKTP"
 cheat692_enable = false
+
+cheat693_desc = "Lakitu throws FlyingCheepCheep"
+cheat693_code = "TPKKIKTP+GPKKLGIA"
+cheat693_enable = false
