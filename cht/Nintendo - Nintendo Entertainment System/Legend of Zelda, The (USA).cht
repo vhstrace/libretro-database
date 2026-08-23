@@ -1,4 +1,4 @@
-cheats = 302
+cheats = 303
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1207,3 +1207,7 @@ cheat300_enable = false
 cheat301_desc = "Monster arrows move very slowly"
 cheat301_code = "AZKAEAEA"
 cheat301_enable = false
+
+cheat302_desc = "Monster shots ricochet three times as long before dying"
+cheat302_code = "ATVEGLAZ"
+cheat302_enable = false
