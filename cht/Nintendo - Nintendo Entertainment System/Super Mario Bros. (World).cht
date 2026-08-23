@@ -1,4 +1,4 @@
-cheats = 683
+cheats = 684
 
 cheat0_desc = "Always Big"
 cheat0_code = "0754:00+0756:01"
@@ -2731,3 +2731,7 @@ cheat681_enable = false
 cheat682_desc = "Pressing Start grants injury invulnerability for a long time"
 cheat682_code = "VOXETPYN"
 cheat682_enable = false
+
+cheat683_desc = "Throwing a fireball slams Mario downward"
+cheat683_code = "NPSLZVNN"
+cheat683_enable = false
