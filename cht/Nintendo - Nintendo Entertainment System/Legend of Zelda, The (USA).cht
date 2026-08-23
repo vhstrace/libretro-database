@@ -1,4 +1,4 @@
-cheats = 294
+cheats = 295
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1175,3 +1175,7 @@ cheat292_enable = false
 cheat293_desc = "Every overworld screen has a heart container waiting outside"
 cheat293_code = "ESOUUAEY"
 cheat293_enable = false
+
+cheat294_desc = "Fast NPC text"
+cheat294_code = "AAOESATA"
+cheat294_enable = false
