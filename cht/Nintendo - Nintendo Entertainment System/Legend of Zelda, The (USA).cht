@@ -1,4 +1,4 @@
-cheats = 310
+cheats = 311
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1239,3 +1239,7 @@ cheat308_enable = false
 cheat309_desc = "Ranged monsters get trigger-happy"
 cheat309_code = "AENAANEN"
 cheat309_enable = false
+
+cheat310_desc = "Recorder reveals an entrance and makes water walkable on any overworld screen"
+cheat310_code = "AEOTNYPZ+AEXTUYTP"
+cheat310_enable = false
