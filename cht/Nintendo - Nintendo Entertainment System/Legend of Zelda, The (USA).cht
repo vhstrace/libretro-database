@@ -1,4 +1,4 @@
-cheats = 280
+cheats = 281
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1119,3 +1119,7 @@ cheat278_enable = false
 cheat279_desc = "Can't collide with flames from the Candle or Magic Book"
 cheat279_code = "AENYUETA"
 cheat279_enable = false
+
+cheat280_desc = "Candle flames do twice as much damage as the Magical Sword"
+cheat280_code = "EASLLIAP"
+cheat280_enable = false
