@@ -1,4 +1,4 @@
-cheats = 681
+cheats = 682
 
 cheat0_desc = "Always Big"
 cheat0_code = "0754:00+0756:01"
@@ -2723,3 +2723,7 @@ cheat679_enable = false
 cheat680_desc = "The flagpole skips the time-to-score countdown"
 cheat680_code = "XXVSGZZP"
 cheat680_enable = false
+
+cheat681_desc = "Throwing a fireball pushes Mario to the right"
+cheat681_code = "YISLZVNY"
+cheat681_enable = false
