@@ -1,4 +1,4 @@
-cheats = 714
+cheats = 715
 
 cheat0_desc = "Always Big"
 cheat0_code = "0754:00+0756:01"
@@ -2855,3 +2855,7 @@ cheat712_enable = false
 cheat713_desc = "Spinies drop from the air repeatedly"
 cheat713_code = "NKUTZATK+AXUTAAPA"
 cheat713_enable = false
+
+cheat714_desc = "Up while standing makes Mario enter a secret pipe"
+cheat714_code = "AEVSUTGE+AENIUTTI+AENSOTAI"
+cheat714_enable = false
