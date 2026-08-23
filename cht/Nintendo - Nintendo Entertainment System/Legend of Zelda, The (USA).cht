@@ -1,4 +1,4 @@
-cheats = 313
+cheats = 314
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1251,3 +1251,7 @@ cheat311_enable = false
 cheat312_desc = "Red Leevers swarm - up to ten at once"
 cheat312_code = "ZAOEELZE"
 cheat312_enable = false
+
+cheat313_desc = "Regular Sword does more damage"
+cheat313_code = "EEOLTIAP"
+cheat313_enable = false
