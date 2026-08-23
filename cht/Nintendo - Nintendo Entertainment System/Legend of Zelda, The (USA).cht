@@ -1,4 +1,4 @@
-cheats = 285
+cheats = 286
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1139,3 +1139,7 @@ cheat283_enable = false
 cheat284_desc = "Disable low-health warning sound"
 cheat284_code = "AAXTUIAG"
 cheat284_enable = false
+
+cheat285_desc = "Disable music"
+cheat285_code = "XTKPUAAX+XTKPKELV+XTKPSEKO"
+cheat285_enable = false
