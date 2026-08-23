@@ -1,4 +1,4 @@
-cheats = 288
+cheats = 289
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1151,3 +1151,7 @@ cheat286_enable = false
 cheat287_desc = "Dropped items vanish almost at once"
 cheat287_code = "AXVLIENY"
 cheat287_enable = false
+
+cheat288_desc = "Dungeon ambient sound plays where it normally doesn't"
+cheat288_code = "APXPGLAA"
+cheat288_enable = false
