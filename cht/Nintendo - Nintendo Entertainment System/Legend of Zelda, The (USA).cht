@@ -1,4 +1,4 @@
-cheats = 273
+cheats = 274
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1091,3 +1091,7 @@ cheat271_enable = false
 cheat272_desc = "Bombed rock walls reveal stairs instead of a cave mouth"
 cheat272_code = "AYEEOYGZ"
 cheat272_enable = false
+
+cheat273_desc = "Bombs detonate almost instantly"
+cheat273_code = "PAONVPAL"
+cheat273_enable = false
