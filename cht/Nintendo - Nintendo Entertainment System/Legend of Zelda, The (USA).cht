@@ -1,4 +1,4 @@
-cheats = 297
+cheats = 298
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1187,3 +1187,7 @@ cheat295_enable = false
 cheat296_desc = "Group-0 monsters always drop an item"
 cheat296_code = "NYUUTAAS"
 cheat296_enable = false
+
+cheat297_desc = "Group-0 monsters drop a heart container first in the kill cycle"
+cheat297_code = "ZPKLZAZX"
+cheat297_enable = false
