@@ -1,4 +1,4 @@
-cheats = 718
+cheats = 719
 
 cheat0_desc = "Always Big"
 cheat0_code = "0754:00+0756:01"
@@ -2871,3 +2871,7 @@ cheat716_enable = false
 cheat717_desc = "Pressing Up costs a life"
 cheat717_code = "AEVSUTGE+AENIUTTI+AENSOTAI+TAEIEYLA"
 cheat717_enable = false
+
+cheat718_desc = "Pressing Up makes Mario hide in the background"
+cheat718_code = "AEVSUTGE+AENIUTTI+AENSOTAI+YAEIEYLA"
+cheat718_enable = false
