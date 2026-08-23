@@ -1,4 +1,4 @@
-cheats = 274
+cheats = 275
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1095,3 +1095,7 @@ cheat272_enable = false
 cheat273_desc = "Bombs detonate almost instantly"
 cheat273_code = "PAONVPAL"
 cheat273_enable = false
+
+cheat274_desc = "Boulder storm on the mountain screens"
+cheat274_code = "AEEEVALE"
+cheat274_enable = false
