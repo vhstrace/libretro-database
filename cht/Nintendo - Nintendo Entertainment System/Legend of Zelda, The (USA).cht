@@ -1,4 +1,4 @@
-cheats = 267
+cheats = 268
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1067,3 +1067,7 @@ cheat265_enable = false
 cheat266_desc = "All enemies on a screen always spawn even if you've defeated some before"
 cheat266_code = "AVXOTAEZ+AVOPLZEZ"
 cheat266_enable = false
+
+cheat267_desc = "Bomb and Candle secret entrances always revealed"
+cheat267_code = "AENAVTLP+AAEANYIA+AAOEOYZZ+AAUAONGA"
+cheat267_enable = false
