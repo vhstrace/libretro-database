@@ -1,4 +1,4 @@
-cheats = 296
+cheats = 297
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1183,3 +1183,7 @@ cheat294_enable = false
 cheat295_desc = "Goriya boomerangs fly much further before turning back"
 cheat295_code = "EKSETPPI"
 cheat295_enable = false
+
+cheat296_desc = "Group-0 monsters always drop an item"
+cheat296_code = "NYUUTAAS"
+cheat296_enable = false
