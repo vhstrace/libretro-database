@@ -1,4 +1,4 @@
-cheats = 308
+cheats = 309
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1231,3 +1231,7 @@ cheat306_enable = false
 cheat307_desc = "Projectiles are blocked with the shield even if Link is not facing the correct direction"
 cheat307_code = "AEEUYUZP"
 cheat307_enable = false
+
+cheat308_desc = "Projectiles are blocked with the shield even when striking"
+cheat308_code = "AANULUTZ"
+cheat308_enable = false
