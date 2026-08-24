@@ -1,4 +1,4 @@
-cheats = 320
+cheats = 321
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1279,3 +1279,7 @@ cheat318_enable = false
 cheat319_desc = "Blue Candle works as many times as you like per screen"
 cheat319_code = "AEKXVPPA"
 cheat319_enable = false
+
+cheat320_desc = "Candle flames shoot out four times as fast"
+cheat320_code = "EEVZKPAZ"
+cheat320_enable = false
