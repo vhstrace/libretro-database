@@ -1,4 +1,4 @@
-cheats = 270
+cheats = 276
 
 cheat0_desc = "Infinite Maximum Coins"
 cheat0_code = "7E0DBF63"
@@ -1079,3 +1079,27 @@ cheat268_enable = false
 cheat269_desc = "Cutscene debug mode: Press L+R during cutscene. Then Up+Select+L+R to cycle scenes."
 cheat269_code = "7DBD-04AF"
 cheat269_enable = false
+
+cheat270_desc = "Overworld-music levels play the boss theme"
+cheat270_code = "D962-D429"
+cheat270_enable = false
+
+cheat271_desc = "One-hit deaths: die on contact even when powered-up"
+cheat271_code = "6DE2-0FAF"
+cheat271_enable = false
+
+cheat272_desc = "Maximum lives cap (lives clamped to 5)"
+cheat272_code = "D060-AD07+D060-AF07"
+cheat272_enable = false
+
+cheat273_desc = "Bonus game triggers after just 5 stars"
+cheat273_code = "D961-AD67+D961-A7A7"
+cheat273_enable = false
+
+cheat274_desc = "Fireball throwing pose duration 3x as long"
+cheat274_code = "F3E8-64A7"
+cheat274_enable = false
+
+cheat275_desc = "Low gravity when jump button released, normal when pressed"
+cheat275_code = "DF2C-AF0F"
+cheat275_enable = false
