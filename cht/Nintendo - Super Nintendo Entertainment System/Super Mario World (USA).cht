@@ -1,4 +1,4 @@
-cheats = 286
+cheats = 287
 
 cheat0_desc = "Infinite Maximum Coins"
 cheat0_code = "7E0DBF63"
@@ -1143,3 +1143,7 @@ cheat284_enable = false
 cheat285_desc = "Ordinary levels draw sprites (and Mario) behind the scenery"
 cheat285_code = "DD68-DF29"
 cheat285_enable = false
+
+cheat286_desc = "Reserve item drops as a P-Balloon / flying red coin / key instead of a powerup"
+cheat286_code = "5A60-D466"
+cheat286_enable = false
