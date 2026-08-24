@@ -1,4 +1,4 @@
-cheats = 318
+cheats = 319
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1271,3 +1271,7 @@ cheat316_enable = false
 cheat317_desc = "Sword hits every enemy on the screen"
 cheat317_code = "AAVLLGGY+AEKULSOG"
 cheat317_enable = false
+
+cheat318_desc = "Zora can also appear on land"
+cheat318_code = "AAOEYNSA"
+cheat318_enable = false
