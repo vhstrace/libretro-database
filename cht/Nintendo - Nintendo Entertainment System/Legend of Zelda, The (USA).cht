@@ -1,4 +1,4 @@
-cheats = 337
+cheats = 338
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1347,3 +1347,7 @@ cheat335_enable = false
 cheat336_desc = "Select freezes the world the way the Recorder does"
 cheat336_code = "GLKTOGEV+NYUVNGPE"
 cheat336_enable = false
+
+cheat337_desc = "Select swaps the screen to the other name table"
+cheat337_code = "GIKTOGEV"
+cheat337_enable = false
