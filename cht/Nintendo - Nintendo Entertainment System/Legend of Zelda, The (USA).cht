@@ -1,4 +1,4 @@
-cheats = 323
+cheats = 324
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1291,3 +1291,7 @@ cheat321_enable = false
 cheat322_desc = "Take the Magical Sword with no extra heart containers"
 cheat322_code = "AAEAVPEL"
 cheat322_enable = false
+
+cheat323_desc = "Take the White Sword with no extra heart containers"
+cheat323_code = "AENESAAG"
+cheat323_enable = false
