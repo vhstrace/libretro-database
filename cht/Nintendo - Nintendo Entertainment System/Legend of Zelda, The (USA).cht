@@ -1,4 +1,4 @@
-cheats = 322
+cheats = 323
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1287,3 +1287,7 @@ cheat320_enable = false
 cheat321_desc = "Sword beams and Magical Rod shots very slow"
 cheat321_code = "AZKYXAEG"
 cheat321_enable = false
+
+cheat322_desc = "Take the Magical Sword with no extra heart containers"
+cheat322_code = "AAEAVPEL"
+cheat322_enable = false
