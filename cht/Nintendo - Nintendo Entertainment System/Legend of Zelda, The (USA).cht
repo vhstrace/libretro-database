@@ -1,4 +1,4 @@
-cheats = 326
+cheats = 327
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1303,3 +1303,7 @@ cheat324_enable = false
 cheat325_desc = "Dungeon doors open and close faster"
 cheat325_code = "PAVXLVAA"
 cheat325_enable = false
+
+cheat326_desc = "The game starts in the first dungeon"
+cheat326_code = "PEVZIIAA"
+cheat326_enable = false
