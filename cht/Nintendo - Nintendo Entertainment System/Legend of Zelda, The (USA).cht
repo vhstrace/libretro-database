@@ -1,4 +1,4 @@
-cheats = 316
+cheats = 317
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1263,3 +1263,7 @@ cheat314_enable = false
 cheat315_desc = "Sword and rod stay extended much longer"
 cheat315_code = "AGNNZNAA"
 cheat315_enable = false
+
+cheat316_desc = "Sword beam leaves behind flames"
+cheat316_code = "AESNAUIL+AESNILIL"
+cheat316_enable = false
