@@ -1,4 +1,4 @@
-cheats = 325
+cheats = 326
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1299,3 +1299,7 @@ cheat323_enable = false
 cheat324_desc = "The door-repair old man charges nothing"
 cheat324_code = "AEOAEAGP"
 cheat324_enable = false
+
+cheat325_desc = "Dungeon doors open and close faster"
+cheat325_code = "PAVXLVAA"
+cheat325_enable = false
