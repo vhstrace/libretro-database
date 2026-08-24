@@ -1,4 +1,4 @@
-cheats = 341
+cheats = 342
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1363,3 +1363,7 @@ cheat339_enable = false
 cheat340_desc = "Going east takes you west"
 cheat340_code = "NYOLTIPE"
 cheat340_enable = false
+
+cheat341_desc = "Going south puts you back in the same room"
+cheat341_code = "AAOLGIAP"
+cheat341_enable = false
