@@ -1,4 +1,4 @@
-cheats = 342
+cheats = 343
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1367,3 +1367,7 @@ cheat340_enable = false
 cheat341_desc = "Going south puts you back in the same room"
 cheat341_code = "AAOLGIAP"
 cheat341_enable = false
+
+cheat342_desc = "Link doesn't freeze while NPCs talk"
+cheat342_code = "AEUAZTAG"
+cheat342_enable = false
