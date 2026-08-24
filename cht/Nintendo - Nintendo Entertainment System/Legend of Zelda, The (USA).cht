@@ -1,4 +1,4 @@
-cheats = 319
+cheats = 320
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1275,3 +1275,7 @@ cheat317_enable = false
 cheat318_desc = "Zora can also appear on land"
 cheat318_code = "AAOEYNSA"
 cheat318_enable = false
+
+cheat319_desc = "Blue Candle works as many times as you like per screen"
+cheat319_code = "AEKXVPPA"
+cheat319_enable = false
