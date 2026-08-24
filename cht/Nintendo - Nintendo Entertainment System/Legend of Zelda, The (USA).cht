@@ -1,4 +1,4 @@
-cheats = 333
+cheats = 334
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1331,3 +1331,7 @@ cheat331_enable = false
 cheat332_desc = "Walk through (only) solid walls in dungeons"
 cheat332_code = "PLXPYZIU"
 cheat332_enable = false
+
+cheat333_desc = "Hold Select for half-speed play"
+cheat333_code = "XYUTNKEN"
+cheat333_enable = false
