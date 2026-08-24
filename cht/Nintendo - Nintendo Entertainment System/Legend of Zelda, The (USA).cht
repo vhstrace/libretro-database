@@ -1,4 +1,4 @@
-cheats = 315
+cheats = 316
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1259,3 +1259,7 @@ cheat313_enable = false
 cheat314_desc = "Square 0 channel plays garbled notes"
 cheat314_code = "NGEOSKEZ"
 cheat314_enable = false
+
+cheat315_desc = "Sword and rod stay extended much longer"
+cheat315_code = "AGNNZNAA"
+cheat315_enable = false
