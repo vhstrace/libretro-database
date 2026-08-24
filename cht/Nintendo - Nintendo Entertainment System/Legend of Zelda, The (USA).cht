@@ -1,4 +1,4 @@
-cheats = 331
+cheats = 332
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1323,3 +1323,7 @@ cheat329_enable = false
 cheat330_desc = "Bombable dungeon walls look solid but can be walked through"
 cheat330_code = "PLXOIXZK"
 cheat330_enable = false
+
+cheat331_desc = "Walk through closed dungeon shutters"
+cheat331_code = "PLUPLZPS"
+cheat331_enable = false
