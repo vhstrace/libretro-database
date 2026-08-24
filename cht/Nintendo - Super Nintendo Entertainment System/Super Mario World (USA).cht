@@ -1,4 +1,4 @@
-cheats = 281
+cheats = 285
 
 cheat0_desc = "Infinite Maximum Coins"
 cheat0_code = "7E0DBF63"
@@ -1123,3 +1123,19 @@ cheat279_enable = false
 cheat280_desc = "Mario exhales bubbles on dry land (out-of-water bubble breathing)"
 cheat280_code = "F930-67D4+6DBF-AF08"
 cheat280_enable = false
+
+cheat281_desc = "A mushroom turns small Mario straight into Fire Mario"
+cheat281_code = "D0A4-0FD9"
+cheat281_enable = false
+
+cheat282_desc = "Every powerup you already have gives you a star instead"
+cheat282_code = "B4A9-0F69"
+cheat282_enable = false
+
+cheat283_desc = "Star power lasts about 16 times longer"
+cheat283_code = "7E32-670D"
+cheat283_enable = false
+
+cheat284_desc = "The overworld runs the in-level main loop"
+cheat284_code = "2CB0-AF0D"
+cheat284_enable = false
