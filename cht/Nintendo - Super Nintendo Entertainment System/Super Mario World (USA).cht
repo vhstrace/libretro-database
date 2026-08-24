@@ -1,4 +1,4 @@
-cheats = 268
+cheats = 269
 
 cheat0_desc = "Infinite Maximum Coins"
 cheat0_code = "7E0DBF63"
@@ -1071,3 +1071,7 @@ cheat266_enable = false
 cheat267_desc = "Cleared Switch Palaces stay on the map and can be re-entered"
 cheat267_code = "5538-0D9F+5B38-0DBF"
 cheat267_enable = false
+
+cheat268_desc = "Beat current level with Start+Select (while paused)"
+cheat268_code = "EDC5-6D6D"
+cheat268_enable = false
