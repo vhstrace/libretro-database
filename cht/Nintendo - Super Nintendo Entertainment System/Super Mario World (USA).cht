@@ -1,4 +1,4 @@
-cheats = 289
+cheats = 292
 
 cheat0_desc = "Infinite Maximum Coins"
 cheat0_code = "7E0DBF63"
@@ -1155,3 +1155,15 @@ cheat287_enable = false
 cheat288_desc = "Every landing shakes the ground like a cape dive-bomb"
 cheat288_code = "6D35-A7D7+6D3C-AD07"
 cheat288_enable = false
+
+cheat289_desc = "Change Yoshi colour (Select, overworld)"
+cheat289_code = "ED60-642D"
+cheat289_enable = false
+
+cheat290_desc = "Green reads as blue - wings from any shell, i.e. a green Yoshi flies with anything in its mouth"
+cheat290_code = "D7E0-0460"
+cheat290_enable = false
+
+cheat291_desc = "Green Yoshi gets the ground pound from any shell"
+cheat291_code = "D4E0-0460"
+cheat291_enable = false
