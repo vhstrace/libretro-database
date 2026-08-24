@@ -1,4 +1,4 @@
-cheats = 336
+cheats = 337
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1343,3 +1343,7 @@ cheat334_enable = false
 cheat335_desc = "Select freezes the world for 96 frames"
 cheat335_code = "GLKTOGEV+ATUVNGPA"
 cheat335_enable = false
+
+cheat336_desc = "Select freezes the world the way the Recorder does"
+cheat336_code = "GLKTOGEV+NYUVNGPE"
+cheat336_enable = false
