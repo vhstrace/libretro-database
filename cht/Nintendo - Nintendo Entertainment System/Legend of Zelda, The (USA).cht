@@ -1,4 +1,4 @@
-cheats = 321
+cheats = 322
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1283,3 +1283,7 @@ cheat319_enable = false
 cheat320_desc = "Candle flames shoot out four times as fast"
 cheat320_code = "EEVZKPAZ"
 cheat320_enable = false
+
+cheat321_desc = "Sword beams and Magical Rod shots very slow"
+cheat321_code = "AZKYXAEG"
+cheat321_enable = false
