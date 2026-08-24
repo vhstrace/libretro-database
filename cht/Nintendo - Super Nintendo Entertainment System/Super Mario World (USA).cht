@@ -1,4 +1,4 @@
-cheats = 259
+cheats = 268
 
 cheat0_desc = "Infinite Maximum Coins"
 cheat0_code = "7E0DBF63"
@@ -1035,3 +1035,39 @@ cheat257_enable = false
 cheat258_desc = "Disable X and Y Buttons Running"
 cheat258_code = "6D2F-AFAF"
 cheat258_enable = false
+
+cheat259_desc = "&quot;Nintendo Presents&quot; flashes by in a single frame"
+cheat259_code = "DFBA-AF6D"
+cheat259_enable = false
+
+cheat260_desc = "every pre-level fade-in is instant"
+cheat260_code = "DEB4-A7A7"
+cheat260_enable = false
+
+cheat261_desc = "every pre-level fade-out is instant"
+cheat261_code = "EFB7-ADD7"
+cheat261_enable = false
+
+cheat262_desc = "the title screen stops pausing before the circle starts opening"
+cheat262_code = "DFBA-6D04"
+cheat262_enable = false
+
+cheat263_desc = "the title screen's circle irises open in 3 frames instead of 59"
+cheat263_code = "7AB7-D4AF"
+cheat263_enable = false
+
+cheat264_desc = "the title screen's opening circle is skipped — boot goes straight to file select"
+cheat264_code = "2DB4-DD0F"
+cheat264_enable = false
+
+cheat265_desc = "&quot;MARIO START!&quot; never appears"
+cheat265_code = "6DBB-67AF"
+cheat265_enable = false
+
+cheat266_desc = "level transitions are instant — entering a level costs 98 frames instead of 154"
+cheat266_code = "DEB4-A7A7+FDB7-AD07+EFB7-ADD7+EDB7-AD67"
+cheat266_enable = false
+
+cheat267_desc = "Cleared Switch Palaces stay on the map and can be re-entered"
+cheat267_code = "5538-0D9F+5B38-0DBF"
+cheat267_enable = false
