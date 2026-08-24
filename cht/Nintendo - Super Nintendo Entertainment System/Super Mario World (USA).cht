@@ -1148,7 +1148,7 @@ cheat286_desc = "Reserve item drops as a P-Balloon / flying red coin / key inste
 cheat286_code = "5A60-D466"
 cheat286_enable = false
 
-cheat287_desc = "Yoshi ground pound on every landing"
+cheat287_desc = "Do the Yoshi ground pound without Yoshi"
 cheat287_code = "DD36-AD67+DD36-A4A7"
 cheat287_enable = false
 
