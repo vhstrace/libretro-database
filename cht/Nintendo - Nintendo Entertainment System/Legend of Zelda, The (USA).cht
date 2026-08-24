@@ -1,4 +1,4 @@
-cheats = 334
+cheats = 335
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1335,3 +1335,7 @@ cheat332_enable = false
 cheat333_desc = "Hold Select for half-speed play"
 cheat333_code = "XYUTNKEN"
 cheat333_enable = false
+
+cheat334_desc = "Select refills Link's hearts instead of pausing"
+cheat334_code = "LTKTOGET"
+cheat334_enable = false
