@@ -1,4 +1,4 @@
-cheats = 338
+cheats = 339
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1351,3 +1351,7 @@ cheat336_enable = false
 cheat337_desc = "Select swaps the screen to the other name table"
 cheat337_code = "GIKTOGEV"
 cheat337_enable = false
+
+cheat338_desc = "Select tells the game you are in a dungeon"
+cheat338_code = "APKTOGET"
+cheat338_enable = false
