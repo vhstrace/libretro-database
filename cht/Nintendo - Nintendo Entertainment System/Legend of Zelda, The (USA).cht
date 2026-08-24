@@ -1,4 +1,4 @@
-cheats = 329
+cheats = 330
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1315,3 +1315,7 @@ cheat327_enable = false
 cheat328_desc = "Some bushes can be pushed (no bracelet needed)"
 cheat328_code = "ITNZXPGT"
 cheat328_enable = false
+
+cheat329_desc = "Push aside overworld rock walls instead of bombing them open"
+cheat329_code = "ITNZOPLT"
+cheat329_enable = false
