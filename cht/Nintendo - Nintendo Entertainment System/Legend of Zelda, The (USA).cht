@@ -1,4 +1,4 @@
-cheats = 327
+cheats = 328
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1307,3 +1307,7 @@ cheat325_enable = false
 cheat326_desc = "The game starts in the first dungeon"
 cheat326_code = "PEVZIIAA"
 cheat326_enable = false
+
+cheat327_desc = "Link's walk cycle animates every frame"
+cheat327_code = "PASNKZTA"
+cheat327_enable = false
