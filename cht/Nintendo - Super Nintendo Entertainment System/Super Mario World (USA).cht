@@ -1,4 +1,4 @@
-cheats = 287
+cheats = 289
 
 cheat0_desc = "Infinite Maximum Coins"
 cheat0_code = "7E0DBF63"
@@ -1147,3 +1147,11 @@ cheat285_enable = false
 cheat286_desc = "Reserve item drops as a P-Balloon / flying red coin / key instead of a powerup"
 cheat286_code = "5A60-D466"
 cheat286_enable = false
+
+cheat287_desc = "Yoshi ground pound on every landing"
+cheat287_code = "DD36-AD67+DD36-A4A7"
+cheat287_enable = false
+
+cheat288_desc = "Every landing shakes the ground like a cape dive-bomb"
+cheat288_code = "6D35-A7D7+6D3C-AD07"
+cheat288_enable = false
