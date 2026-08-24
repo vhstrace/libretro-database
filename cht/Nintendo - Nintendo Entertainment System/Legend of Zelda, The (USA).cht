@@ -1,4 +1,4 @@
-cheats = 340
+cheats = 341
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1359,3 +1359,7 @@ cheat338_enable = false
 cheat339_desc = "The game permanently runs at half speed"
 cheat339_code = "EIUVXGEY"
 cheat339_enable = false
+
+cheat340_desc = "Going east takes you west"
+cheat340_code = "NYOLTIPE"
+cheat340_enable = false
