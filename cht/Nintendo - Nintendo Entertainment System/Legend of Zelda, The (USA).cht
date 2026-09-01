@@ -1,4 +1,4 @@
-cheats = 343
+cheats = 344
 
 cheat0_desc = "Have All Tri-Force Pieces"
 cheat0_code = "0671:FF"
@@ -1371,3 +1371,8 @@ cheat341_enable = false
 cheat342_desc = "Link doesn't freeze while NPCs talk"
 cheat342_code = "AEUAZTAG"
 cheat342_enable = false
+
+cheat342_desc = "Start a new game with 'dark sword' (and 0 max bombs)"
+cheat342_code = "AAKOXYIZ+GAKOKNAA"
+cheat342_enable = false
+
